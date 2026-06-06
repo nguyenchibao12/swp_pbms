@@ -1,0 +1,29 @@
+{
+  "name": "pbms-server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "dev:demo": "nodemon --exec \"node --env-file=.env.demo\" src/index.js",
+    "start": "node src/index.js",
+    "seed": "node src/seeders/seed.js",
+    "seed:demo": "node --env-file=.env.demo src/seeders/demo.seed.js",
+    "reset:demo": "node --env-file=.env.demo src/seeders/demo.seed.js --reset"
+  },
+  "dependencies": {
+    "@payos/node": "^2.0.5",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "express-validator": "^7.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.14.1",
+    "pbms": "file:..",
+    "sequelize": "^6.37.7",
+    "sqlite3": "^6.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
